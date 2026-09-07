@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Phalguni</h1>
+<h1 align="center">Hi 👋, I'm Malla Phalguni</h1>
 <h3 align="center">Computer Science Student | Developer | Cybersecurity Learner</h3>
 
 ---
